@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+conda-meta/
+
+# Secrets
+*.key
+*.pem
+*.token
+.env.*
+
+# Logs and temporary outputs
+*.log
+logs/
+runs/
+wandb/
+tensorboard/
+results/
+sacred/
+
+# Models and checkpoints
+*.pt
+*.pth
+*.th
+*.ckpt
+checkpoints/
+models/
+
+# StarCraft / SMAC local assets
+StarCraftII/
+SC2*/
+*.SC2Map
+
+# Large / local artifacts
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.pdf
+*.doc
+*.docx
+
+# Cursor / IDE
+.cursor/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
